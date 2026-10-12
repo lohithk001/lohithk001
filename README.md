@@ -102,24 +102,22 @@ I build **full-stack apps** and **LLM-powered products**. I turn coffee into cod
 
 ---
 
+
 ## 📊 GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=lohithk001&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lohithk001&theme=tokyonight&hide_border=true&layout=compact" />
 </p>
+
 <p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=lohithk001&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=lohithk001&theme=tokyonight&hide_border=true" />
 </p>
 
 ## 📈 Contribution Graph
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lohithk001&theme=tokyo-night&hide_border=true&area=true&radius=8" width="100%"/>
-
-## 🏆 Trophies
-
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=lohithk001&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
+  <img src="https://ghchart.rshah.org/36BCF7/lohithk001" width="95%" />
 </p>
 
 ---
@@ -132,7 +130,7 @@ Reach me at **dev.lohithk@gmail.com** or on [LinkedIn](https://linkedin.com/in/h
 <p align="center"><i>Let's build something awesome together. ⚡</i></p>
 
 <p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=lohithk001&icon=0&color=0" />
+  <img src="https://komarev.com/ghpvc/?username=lohithk001&style=for-the-badge&color=302b63&label=PROFILE+VIEWS" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=120&section=footer" width="100%"/>
