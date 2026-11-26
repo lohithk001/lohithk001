@@ -1,136 +1,115 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=200&section=header&text=Lohith%20K&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20and%20AI%20Engineer&descAlignY=60&descSize=20" width="100%"/>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Software+%7C+AI+%2F+Gen+AI+Engineer;Building+LLM-powered+products;AWS+Community+Builder;Open+to+work+%E2%80%A2+Bangalore" alt="Typing SVG" />
-</p>
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · lohithk001</sub></p>
+<h1>LOHITH K</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-<p align="center">
-  <a href="https://lohithk.netlify.app"><img src="https://img.shields.io/badge/Portfolio-302b63?style=for-the-badge&logo=netlify&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/heylohithk"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:dev.lohithk@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://instagram.com/lohithk01"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-</p>
-
----
-
-## 💫 About Me
-
-I build **full-stack apps** and **LLM-powered products**. I turn coffee into code, debug at 3AM, and love a good meme and an even better merge. 🚀
-
-- 🎓 **B.E. Computer Science (2026)**, KNS Institute of Technology, **CGPA 8.9**
-- 📍 **Bangalore, India**
-- ☁️ **AWS Community Builder**
-- 🧑‍💻 **Full-Stack Development training** at Qspiders, Bangalore
-- 🔭 **Building:** FoodLens · AI Job Dashboard · LearnWave
-- 🎯 **Looking for:** entry-level **Software Engineer / AI Engineer** roles in Bangalore
-
----
-
-## 🛠 Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,java,cpp,c&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=django,fastapi,nodejs,express,prisma&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=aws,git,github,docker,linux,postman,vscode&theme=dark" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/RAG-302b63?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white"/>
-</p>
-
----
-
-## 🚀 Featured Projects
-## 🚀 Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎓 <a href="https://github.com/lohithk001/LearnWave">LearnWave</a></h3>
-      <b>AI-powered Learning Management System</b> (team-led)<br/><br/>
-      ▸ <b>65+</b> REST endpoints and <b>34</b> Prisma models<br/>
-      ▸ <b>~37.6k</b> lines of TypeScript<br/>
-      ▸ Gamified <b>XP engine</b> and <b>JWT</b> auth<br/>
-      ▸ <b>CI/CD</b> with <b>72%</b> test coverage<br/><br/>
-      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs"/>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎵 <a href="https://github.com/lohithk001/Vybe">Vybe</a></h3>
-      <b>Music streaming web app</b><br/><br/>
-      ▸ Personal project, source on GitHub<br/><br/>
-      <img src="https://img.shields.io/badge/Web_App-302b63?style=flat-square"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏁 HackerRank Orchestrate</h3>
-      <b>AI-built challenge projects</b><br/><br/>
-      ▸ <b>WhatsApp Notification Router:</b> multimodal classifier with <b>OCR, ASR, rule engine and LLM refinement</b>, hardened against prompt injection<br/>
-      ▸ <b>Insurance Claim Verifier:</b> <b>Claude Vision</b> with a 14-field output schema<br/><br/>
-      <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54"/>
-      <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛒 AuraMart</h3>
-      <b>E-commerce frontend</b> (built during Qspiders training)<br/><br/>
-      ▸ Product listing UI built with <b>React + Vite</b><br/>
-      ▸ Data pulled from a product API<br/><br/>
-      <img src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react"/>
-      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
-    </td>
-  </tr>
+<p><a href="https://github.com/lohithk001">GitHub</a> &nbsp;·&nbsp; <a href="https://lohithk.netlify.app/">Website</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/170538681?u=b0a05f2681b1303816ab79afee8b3b36dd428019&amp;v=4" width="180" alt="LOHITH K GitHub avatar" />
+</td>
+</tr>
 </table>
-<details>
-<summary><b>🧩 More builds</b></summary>
-<br/>
+</div>
 
-- 📲 **WhatsApp Notification Router** (HackerRank Orchestrate): multimodal classifier with **OCR, ASR, a rule engine and an LLM refinement layer**, hardened against prompt injection
-- 🛡️ **Insurance Claim Verifier** (HackerRank): **Claude Vision** with a 14-field structured output schema
-- 🎵 **[Vybe](https://github.com/lohithk001/Vybe)**: music streaming web app
-- 💬 **CHATME**: real-time **MERN** chat with WebSocket, JWT auth and Google Calendar/Meet integration
-- 🛒 **AuraMart**: React + Vite e-commerce frontend, built during training
+<h2>What teams can evaluate quickly</h2>
 
-</details>
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · TypeScript · JavaScript · Python</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>12 repositories · 9 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>17 contributions · 12 active days</p></td>
+</tr>
+</table>
 
----
+<p><sub>Building useful software and sharing the work in public.</sub></p>
 
+<h2>Proof at a glance</h2>
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lohithk001&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lohithk001&theme=tokyonight&hide_border=true&layout=compact" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=lohithk001&theme=tokyonight&hide_border=true" />
-</p>
-
-## 📈 Contribution Graph
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>12</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>9</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>17</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>4</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/36BCF7/lohithk001" width="95%" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=lohithk001&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170538681%3Fu%3Db0a05f2681b1303816ab79afee8b3b36dd428019%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=lohithk001&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170538681%3Fu%3Db0a05f2681b1303816ab79afee8b3b36dd428019%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="LOHITH K GitHub proof metrics" />
+</picture>
 </p>
 
----
+<h2>Selected work</h2>
 
-## 📫 Let's Connect
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=lohithk001&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170538681%3Fu%3Db0a05f2681b1303816ab79afee8b3b36dd428019%26v%3D4&repos=lohithk001%2FLearnWave%2Clohithk001%2FAuraMart%2Clohithk001%2FVybe%2Clohithk001%2FChatWave&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=lohithk001&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170538681%3Fu%3Db0a05f2681b1303816ab79afee8b3b36dd428019%26v%3D4&repos=lohithk001%2FLearnWave%2Clohithk001%2FAuraMart%2Clohithk001%2FVybe%2Clohithk001%2FChatWave&v=recruiter-projects-1&mode=dark" width="100%" alt="LOHITH K selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/lohithk001/LearnWave">LearnWave</a></h3>
+<p>My Software Product</p>
+<p><sub>TypeScript · ⭐ 3 · 🍴 0</sub></p>
+<p><a href="https://github.com/lohithk001/LearnWave">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-I'm open to **entry-level Software Engineer / AI Engineer** roles in **Bangalore**.
-Reach me at **dev.lohithk@gmail.com** or on [LinkedIn](https://linkedin.com/in/heylohithk).
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/lohithk001/AuraMart">AuraMart</a></h3><p>E-commerce frontend built with React + Vite: product listing, cart-style UI, responsive layout.</p><p><sub>JavaScript · ⭐ 2</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/lohithk001/Vybe">Vybe</a></h3><p>VYBE — A Gen-Z music streaming experience powered by YouTube, featuring AI-powered playlists, mood-based discovery, personalized recommendations, and</p><p><sub>TypeScript · ⭐ 1</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/lohithk001/ChatWave">ChatWave</a></h3><p>a platform for Chatting inspired from Whatsapp</p><p><sub>Open source · ⭐ 1</sub></p></td>
+</tr>
+</table>
 
-<p align="center"><i>Let's build something awesome together. ⚡</i></p>
+<h2>Technical toolkit</h2>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=lohithk001&style=for-the-badge&color=302b63&label=PROFILE+VIEWS" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=lohithk001&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170538681%3Fu%3Db0a05f2681b1303816ab79afee8b3b36dd428019%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=lohithk001&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170538681%3Fu%3Db0a05f2681b1303816ab79afee8b3b36dd428019%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="LOHITH K technology stack" />
+</picture>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=120&section=footer" width="100%"/>
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>58% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>23% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>8% of public code</sub></td>
+<td width="20%" align="center"><strong>Go</strong><br /><sub>5% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>3% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=lohithk001&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170538681%3Fu%3Db0a05f2681b1303816ab79afee8b3b36dd428019%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=lohithk001&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170538681%3Fu%3Db0a05f2681b1303816ab79afee8b3b36dd428019%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="LOHITH K contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/lohithk001">GitHub</a><br /><a href="https://lohithk.netlify.app/">Website</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>LOHITH K · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
